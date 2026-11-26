@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- header-->
+<header class="site-header">
+    <div class="site-nav">
+        <a href="home.html"><img src="./img/logo.jpg" alt="#" class="logo"></a>
+    
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <i id="menu-close-button" class="fa-solid fa-xmark"></i>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="calculator.html">Calculator</a></li>
+                    <li><a href="quote.html">Quote</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a class="button" href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20solar%20installation."
+                    target="_blank"  rel="noopener noreferrer">Start a Project</a></li>
+                 </ul>
+                 <i id="menu-open-button"  class="fa-solid fa-bars"></i>
+            </nav>
+    </div>
+</header>
+<main>
+    <!-- quote banner -->
+<section class="ban ban-short" aria-labelledby="ban-title">
+  <div class="ban-inner">
+    <h1 class="ban-title" id="ban-title">Request a Free Quote</h1>
+  </div>
+</section>
+
+<!-- quote form -->
+<section class="qt" aria-label="Quote request form">
+  <p class="qt-intro">Kindly fill out the short form below to request a free quote</p>
+
+  <form class="qt-form" id="quote-form">
+
+    <div class="qt-field">
+      <span class="qt-label">Full Name <b>*</b></span>
+      <div class="qt-row">
+        <div>
+          <input type="text" name="first" aria-label="First name" required>
+          <small>First</small>
+        </div>
+        <div>
+          <input type="text" name="last" aria-label="Last name" required>
+          <small>Last</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="qt-field">
+      <label class="qt-label" for="email">Email Address <b>*</b></label>
+      <input type="email" id="email" name="email" required>
+    </div>
+
+    <div class="qt-field">
+      <label class="qt-label" for="phone">Phone Number <b>*</b></label>
+      <input type="tel" id="phone" name="phone" required>
+    </div>
+
+    <div class="qt-field">
+      <label class="qt-label" for="location">Your Location <b>*</b></label>
+      <input type="text" id="location" name="location" required>
+      <small>For example: Lagos state</small>
+    </div>
+
+    <fieldset class="qt-field qt-services">
+      <legend class="qt-label">Select Service for Which Quote is Required <b>*</b></legend>
+
+      <label><input type="checkbox" name="service" value="Solar Energy Solution"> Solar Energy Solution</label>
+      <label><input type="checkbox" name="service" value="Power Generator Sales and Installation"> Power Generator Sales and Installation</label>
+      <label><input type="checkbox" name="service" value="Electrical Wiring"> Electrical Wiring</label>
+      <label><input type="checkbox" name="service" value="E-mobility Infrastructure"> E-mobility Infrastructure</label>
+    </fieldset>
+
+    <div class="qt-field">
+      <label class="qt-label" for="message">Message <b>*</b></label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+      <small>Kindly provide some details regarding the service you require.</small>
+    </div>
+
+    <p class="qt-error" id="qt-error" role="alert"></p>
+
+    <button class="qt-submit" type="submit">Submit</button>
+
+  </form>
+</section>
+</main>
+
+  <!-- footer / contact -->
+<footer class="ft" id="contact">
+
+  <div class="ft-head">
+    <h2>Contact Information</h2>
+    <p>We are here to assist you. Reach out using any of the options below:</p>
+  </div>
+
+  <div class="ft-grid">
+
+    <div class="ft-col">
+      <span class="ft-icon"><i class="fa-solid fa-location-dot"></i></span>
+      <div>
+        <h3>Office Address</h3>
+        <p>Agbede, Ikorodu, Lagos state, Nigeria</p>
+      </div>
+    </div>
+
+    <div class="ft-col ft-list">
+      <h3>Jo Power Engineering</h3>
+      <a href="tel:+2349133609470">
+        <span class="ft-icon"><i class="fa-solid fa-phone"></i></span>
+        +234 913 360 09470
+      </a>
+      <a href="https://wa.me/2349133609470">
+        <span class="ft-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        WhatsApp Only
+      </a>
+      <a href="jopowerengineering@gmail.com">
+        <span class="ft-icon"><i class="fa-solid fa-envelope"></i></span>
+        jopowerengineering@gmail.com
+      </a>
+    </div>
+
+    <div class="ft-col ft-list">
+      <h3>Sales and Support</h3>
+      <a href="tel:+2349133609470">
+        <span class="ft-icon"><i class="fa-solid fa-phone"></i></span>
+        +234 913 360 09470
+      </a>
+      <a href="https://wa.me/2349133609470">
+        <span class="ft-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        WhatsApp Only
+      </a>
+      <a href="mailto:support@yourdomain.com">
+        <span class="ft-icon"><i class="fa-solid fa-envelope"></i></span>
+        jopowerengineering@gmail.com
+      </a>
+    </div>
+
+  </div>
+
+  <div class="ft-social">
+    <p>Connect with us on social media</p>
+    <div class="ft-social-row">
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="https://www.instagram.com/jopowerengineering1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <div class="ft-bottom">
+    <p>&copy; 2026 Jo Power Engineering. All rights reserved.</p>
+  </div>
+
+</footer>
+
+    
+<script src="script.js"></script>
+</body>
+</html>

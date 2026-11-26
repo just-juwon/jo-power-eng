@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- header-->
+<header class="site-header">
+    <div class="site-nav">
+        <a href="home.html"><img src="./img/logo.jpg" alt="#" class="logo"></a>
+    
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <i id="menu-close-button" class="fa-solid fa-xmark"></i>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="calculator.html">Calculator</a></li>
+                    <li><a href="quote.html">Quote</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a class="button" href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20solar%20installation."
+                    target="_blank"  rel="noopener noreferrer">Start a Project</a></li>
+                 </ul>
+                 <i id="menu-open-button"  class="fa-solid fa-bars"></i>
+            </nav>
+    </div>
+</header>
+<main>
+    <!-- contact banner -->
+<section class="ban ban-short ban-crumbs" aria-labelledby="ban-title">
+  <div class="ban-inner">
+    <h1 class="ban-title" id="ban-title">Contact Us</h1>
+    <p class="crumbs">
+      <a href="home.html">Home</a>
+      <i class="crumb-dot" aria-hidden="true"></i>
+      Contact
+    </p>
+  </div>
+</section>
+
+<!-- contact -->
+<section class="ct" id="get-in-touch" aria-labelledby="ct-title">
+
+  <div class="ct-head">
+    <p class="ct-eyebrow">Contact us</p>
+    <h2 id="ct-title">If you have any query, feel free to contact us</h2>
+    <span class="ct-line" aria-hidden="true"></span>
+  </div>
+
+  <div class="ct-info">
+
+    <div class="ct-item">
+      <span class="ct-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+      <div>
+        <p>Call to ask any question</p>
+        <a href="tel:+2349133609470">+234 9133 609 470</a>
+      </div>
+    </div>
+
+    <div class="ct-item">
+      <span class="ct-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+      <div>
+        <p>Email to get a free quote</p>
+        <a href="mailto:jopowerengineering@gmail.com">jopowerengineering@gmail.com</a>
+      </div>
+    </div>
+
+    <div class="ct-item">
+      <span class="ct-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+      <div>
+        <p>Visit our office address</p>
+        <address>Agbede, Ikorodu, Lagos State, Nigeria</address>
+      </div>
+    </div>
+
+  </div>
+
+  <form class="ct-form" id="contact-form">
+    <div class="ct-row">
+      <input type="text" name="name" placeholder="Your Name" aria-label="Your name" required>
+      <input type="email" name="email" placeholder="Your Email" aria-label="Your email" required>
+    </div>
+
+    <input type="text" name="subject" placeholder="Subject" aria-label="Subject" required>
+
+    <textarea name="message" rows="6" placeholder="Message" aria-label="Message" required></textarea>
+
+    <p class="ct-status" id="ct-status" role="alert"></p>
+
+    <button class="ct-btn" type="submit">Send Message</button>
+  </form>
+
+</section>
+</main>
+ <!-- footer / contact -->
+<footer class="ft" id="contact">
+
+  <div class="ft-head">
+    <h2>Contact Information</h2>
+    <p>We are here to assist you. Reach out using any of the options below:</p>
+  </div>
+
+  <div class="ft-grid">
+
+    <div class="ft-col">
+      <span class="ft-icon"><i class="fa-solid fa-location-dot"></i></span>
+      <div>
+        <h3>Office Address</h3>
+        <p>Agbede, Ikorodu, Lagos state, Nigeria</p>
+      </div>
+    </div>
+
+    <div class="ft-col ft-list">
+      <h3>Jo Power Engineering</h3>
+      <a href="tel:+2349133609470">
+        <span class="ft-icon"><i class="fa-solid fa-phone"></i></span>
+        +234 913 360 09470
+      </a>
+      <a href="https://wa.me/2349133609470">
+        <span class="ft-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        WhatsApp Only
+      </a>
+      <a href="jopowerengineering@gmail.com">
+        <span class="ft-icon"><i class="fa-solid fa-envelope"></i></span>
+        jopowerengineering@gmail.com
+      </a>
+    </div>
+
+    <div class="ft-col ft-list">
+      <h3>Sales and Support</h3>
+      <a href="tel:+2349133609470">
+        <span class="ft-icon"><i class="fa-solid fa-phone"></i></span>
+        +234 913 360 09470
+      </a>
+      <a href="https://wa.me/2349133609470">
+        <span class="ft-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        WhatsApp Only
+      </a>
+      <a href="mailto:support@yourdomain.com">
+        <span class="ft-icon"><i class="fa-solid fa-envelope"></i></span>
+        jopowerengineering@gmail.com
+      </a>
+    </div>
+
+  </div>
+
+  <div class="ft-social">
+    <p>Connect with us on social media</p>
+    <div class="ft-social-row">
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="https://www.instagram.com/jopowerengineering1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <div class="ft-bottom">
+    <p>&copy; 2026 Jo Power Engineering. All rights reserved.</p>
+  </div>
+
+</footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

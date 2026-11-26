@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- header-->
+<header class="site-header">
+    <div class="site-nav">
+        <a href="home.html"><img src="./img/logo.jpg" alt="#" class="logo"></a>
+    
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <i id="menu-close-button" class="fa-solid fa-xmark"></i>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="calculator.html">Calculator</a></li>
+                    <li><a href="quote.html">Quote</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a class="button" href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20installation."
+                    target="_blank"  rel="noopener noreferrer">Start a Project</a></li>
+                 </ul>
+                 <i id="menu-open-button"  class="fa-solid fa-bars"></i>
+            </nav>
+    </div>
+</header>
+<main>
+    <!-- products intro -->
+<section class="mk-hero" aria-labelledby="mk-title">
+  <div class="mk-content">
+    <p class="mk-eyebrow">JO Power Engineering</p>
+    <h1 class="mk-title" id="mk-title">Equipment Catalogue</h1>
+
+    <p class="mk-text">
+      Explore our range of solar solutions, electrical materials, power generators, and smart energy technologies designed 
+      to meet the needs of homes, businesses, and industrial projects.
+    </p>
+
+    <div class="mk-actions">
+      <a class="mk-btn mk-solid" href="#products-list">Our Products</a>
+      <a class="mk-btn mk-outline" href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20product.">Request a Product</a>
+      <a class="mk-btn mk-solid" href="quote.html">View My Quotations</a>
+      <a class="mk-btn mk-outline" href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20become%20a%20supplier.">Become a Supplier</a>
+    </div>
+
+    <p class="mk-note">
+      Product are gotten from trusted suppliers , specifications and delivery are confirmed individually.
+    </p>
+  </div>
+</section>
+
+<!-- product list -->
+<section class="pd" id="products-list" aria-labelledby="pd-title">
+
+  <div class="pd-head">
+    <p class="pd-eyebrow">Products</p>
+    <h2 id="pd-title">Equipment for homes, businesses and projects.</h2>
+  </div>
+
+  <div class="pd-grid">
+
+    <article class="pd-card">
+      <span class="pd-tag">Solar</span>
+      <img src="./img/halfcut.jpg" alt="Mono solar panel">
+      <div class="pd-body">
+        <h3>Half Cut Solar Panel</h3>
+        <p>High-efficiency Half cut panel for homes and commercial systems.</p>
+        <div class="pd-spec">550W | MONO</div>
+        <a class="pd-btn" target="_blank" rel="noopener noreferrer"
+           href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20order%20the%20Halfcut%20Solar%20Panel.">
+          <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="pd-card">
+      <span class="pd-tag">Hybrid Inverters</span>
+      <img src="./img/hybrid.jpg" alt="Hybrid inverter">
+      <div class="pd-body">
+        <h3>Hybrid Inverter</h3>
+        <p>Pure sine wave inverter with built-in solar charge controller.</p>
+        <div class="pd-spec">5KVA | HYBRID</div>
+        <a class="pd-btn" target="_blank" rel="noopener noreferrer"
+           href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20order%20the%20Hybrid%20Inverter.">
+          <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="pd-card">
+      <span class="pd-tag">Off-grid Inverters</span>
+      <img src="./img/off-grid.jpg" alt="Off-grid inverter">
+      <div class="pd-body">
+        <h3>Off-grid Inverter</h3>
+        <p>Pure sine wave inverter: reliable, efficient and independent.</p>
+        <div class="pd-spec">5KVA | HYBRID</div>
+        <a class="pd-btn" target="_blank" rel="noopener noreferrer"
+           href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20order%20the%20Off-grid%20Inverter.">
+          <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="pd-card">
+      <span class="pd-tag">Solar Charge Controllers</span>
+      <img src="./img/mppt.jpg" alt="Charge Controllers">
+      <div class="pd-body">
+        <h3>Solar Charge Controllers</h3>
+        <p>Used in Off-gridayatems to maintain batteries.</p>
+        <div class="pd-spec">12V | 24V</div>
+        <a class="pd-btn" target="_blank" rel="noopener noreferrer"
+           href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20order%20the%20Charge%20Controllers.">
+          <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="pd-card">
+      <span class="pd-tag">Lithium Batteries</span>
+      <img src="./img/lithium.JPG" alt="Lithium battery">
+      <div class="pd-body">
+        <h3>Lithium Battery</h3>
+        <p>Long-life lithium storage for backup power and solar systems.</p>
+        <div class="pd-spec">5KWH | LITHIUM</div>
+        <a class="pd-btn" target="_blank" rel="noopener noreferrer"
+           href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20order%20the%20Lithium%20Battery.">
+          <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="pd-card">
+      <span class="pd-tag">Tubular Batteries</span>
+      <img src="./img/tubular.JPG" alt="Tubular battery">
+      <div class="pd-body">
+        <h3>Tubular Battery</h3>
+        <p>Long-life storage for backup power and solar systems.</p>
+        <div class="pd-spec">5KWH | TUBULAR</div>
+        <a class="pd-btn" target="_blank" rel="noopener noreferrer"
+           href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20order%20the%20Tubular%20Battery.">
+          <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="pd-card">
+      <span class="pd-tag">Battery Cabinet and Racks</span>
+      <img src="./img/battery cabinet.JPG" alt="Battery cabinet">
+      <div class="pd-body">
+        <h3>Battery Cabinett</h3>
+        <p>Storage for backup power and solar systems lithium batteries.</p>
+        <div class="pd-spec">5KWH | LITHIUM</div>
+        <a class="pd-btn" target="_blank" rel="noopener noreferrer"
+           href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20order%20the%20Battery%20Cabinet.">
+          <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="pd-card">
+      <span class="pd-tag">Breakers & Surge protection devices</span>
+      <img src="./img/surge surge.jpg" alt="Breakers & Surge protectors">
+      <div class="pd-body">
+        <h3>Breakers & Surge protectors</h3>
+        <p>Protect electrical system from short circuits and overload.</p>
+        <div class="pd-spec">230V | DC/AC</div>
+        <a class="pd-btn" target="_blank" rel="noopener noreferrer"
+           href="https://wa.me/23409133609470?text=Hello%2C%20I%20would%20like%20to%20order%20the%20Surge%Protector.">
+          <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="pd-card">
+      <span class="pd-tag">Automatic Transfer Switch</span>
+      <img src="./img/ATS.JPG" alt="ATS">
+      <div class="pd-body">
+        <h3>Automatic Transfer Swutch</h3>
+        <p>Automatically switches between power sources, ensuring uninterrupted electricity supply </p>
+        <div class="pd-spec">220V| 240V</div>
+        <a class="pd-btn" target="_blank" rel="noopener noreferrer"
+           href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20order%20the%20Automatic%20Transfer%20Switch.">
+          <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+        </a>
+      </div>
+    </article>
+
+
+    <article class="pd-card">
+      <span class="pd-tag">Generators</span>
+      <img src="./img/gengen.JPG" alt="Silent diesel generator">
+      <div class="pd-body">
+        <h3>Silent Diesel Generator</h3>
+        <p>Reliable standby power for estates, offices and industrial sites.</p>
+        <div class="pd-spec">20KVA | SILENT</div>
+        <a class="pd-btn" target="_blank" rel="noopener noreferrer"
+           href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20order%20the%20Silent%20Diesel%20Generator.">
+          <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="pd-card">
+      <span class="pd-tag">Lighting</span>
+      <img src="./img/solar light.JPG" alt="Solar street light">
+      <div class="pd-body">
+        <h3>All-in-One Solar Street Light</h3>
+        <p>Integrated panel, battery and controller with motion sensor.</p>
+        <div class="pd-spec">100W | LED</div>
+        <a class="pd-btn" target="_blank" rel="noopener noreferrer"
+           href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20order%20the%20Solar%20Street%20Light.">
+          <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+        </a>
+      </div>
+    </article>
+
+    <article class="pd-card">
+      <span class="pd-tag">Solar Generator</span>
+      <img src="./img/solar gen.JPG" alt="SG">
+      <div class="pd-body">
+        <h3>Solar Grenerators</h3>
+        <p>Provides reliable, clean energy through solar power and battery storage.</p>
+        <div class="pd-spec">24V | Battery</div>
+        <a class="pd-btn" target="_blank" rel="noopener noreferrer"
+           href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20order%20the%20Solar%20Generator%20Station.">
+          <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+        </a>
+      </div>
+    </article>    
+  </div>
+</section>
+
+<!-- project call to action -->
+<section class="cta" aria-labelledby="cta-title">
+  <div class="cta-text">
+    <h2 id="cta-title">Looking for something else?</h2>
+    <p>
+        Tell us the product you are looking for and our Team
+        will source it, confirm availability and send you a quote
+    </p>
+  </div>
+
+  <a class="cta-btn" href="quote.html">Contact the Engineering Team</a>
+</section>
+</main>
+
+<!-- footer / contact -->
+<footer class="ft" id="contact">
+
+  <div class="ft-head">
+    <h2>Contact Information</h2>
+    <p>We are here to assist you. Reach out using any of the options below:</p>
+  </div>
+
+  <div class="ft-grid">
+
+    <div class="ft-col">
+      <span class="ft-icon"><i class="fa-solid fa-location-dot"></i></span>
+      <div>
+        <h3>Office Address</h3>
+        <p>Agbede, Ikorodu, Lagos state, Nigeria</p>
+      </div>
+    </div>
+
+    <div class="ft-col ft-list">
+      <h3>Jo Power Engineering</h3>
+      <a href="tel:+2349133609470">
+        <span class="ft-icon"><i class="fa-solid fa-phone"></i></span>
+        +234 913 360 09470
+      </a>
+      <a href="https://wa.me/2349133609470">
+        <span class="ft-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        WhatsApp Only
+      </a>
+      <a href="jopowerengineering@gmail.com">
+        <span class="ft-icon"><i class="fa-solid fa-envelope"></i></span>
+        jopowerengineering@gmail.com
+      </a>
+    </div>
+
+    <div class="ft-col ft-list">
+      <h3>Sales and Support</h3>
+      <a href="tel:+2349133609470">
+        <span class="ft-icon"><i class="fa-solid fa-phone"></i></span>
+        +234 913 360 09470
+      </a>
+      <a href="https://wa.me/2349133609470">
+        <span class="ft-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        WhatsApp Only
+      </a>
+      <a href="mailto:support@yourdomain.com">
+        <span class="ft-icon"><i class="fa-solid fa-envelope"></i></span>
+        jopowerengineering@gmail.com
+      </a>
+    </div>
+
+  </div>
+
+  <div class="ft-social">
+    <p>Connect with us on social media</p>
+    <div class="ft-social-row">
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="https://www.instagram.com/jopowerengineering1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <div class="ft-bottom">
+    <p>&copy; 2026 Jo Power Engineering. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>    
+</body>
+</html>

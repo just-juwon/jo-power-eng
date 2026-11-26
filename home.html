@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- header-->
+<header class="site-header">
+    <div class="site-nav">
+        <a href="home.html"><img src="./img/logo.jpg" alt="#" class="logo"></a>
+    
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <i id="menu-close-button" class="fa-solid fa-xmark"></i>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="calculator.html">Calculator</a></li>
+                    <li><a href="quote.html">Quote</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a class="button" href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20solar%20installation."
+                    target="_blank"  rel="noopener noreferrer">Start a Project</a></li>
+                 </ul>
+                 <i id="menu-open-button"  class="fa-solid fa-bars"></i>
+            </nav>
+    </div>
+</header>
+<!-- hero-section-->
+<main>
+    <section class="hero" id="hero" aria-label="Solar installation services">
+      <div class="hero-shade"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">ELECTRICAL ENGINEERING SERVICES</p>
+        <h1>Electrical Installation(Solar and Power Generators)<br><strong>&amp; Electrical Wiring</strong></h1>
+        
+        <div class="hero-actions">
+          <a class="button button-primary" href="#services">Our Services</a>
+          <a class="button button-light"
+               href="quote.html">Request a Quote</a>
+        </div>
+      </div>
+
+      <div class="slider-dots" aria-label="Background slide indicators">
+        <button class="dot active" type="button" aria-label="Show background 1" data-slide="0"></button>
+        <button class="dot" type="button" aria-label="Show background 2" data-slide="1"></button>
+        <button class="dot" type="button" aria-label="Show background 3" data-slide="2"></button>
+      </div>
+    </section>
+
+<!-- who we are -->
+<section class="who" id="about" aria-labelledby="who-title">
+
+  <div class="who-intro">
+    <p class="who-eyebrow">Who we are</p>
+
+    <h2 class="who-title" id="who-title">
+      We are an electrical engineering company on a mission to power Nigeria.
+    </h2>
+
+    <p class="who-text">
+      We believe Nigeria can become an ultra-developed country by delivering reliable power solutions for homes and businesses through expert solar installation,
+      power generator installation, and professional electrical wiring services.
+    </p>
+    <a class="btn-outline" href="about.html">
+      More about us <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+
+  <figure class="who-figure">
+    <img src="./img/who-image.jpeg" alt="Aerial view of a city skyline with a tall tower">
+    <figcaption>The people deserve power that never blinks.</figcaption>
+  </figure>
+
+  <div class="who-pillars">
+    <div class="pillar">
+      <p class="pillar-label">Our vision</p>
+      <h3>To be a solution to power.</h3>
+    </div>
+
+    <div class="pillar">
+      <p class="pillar-label">Our mission</p>
+      <h3>To deliver the future of smart energies to Nigeria.</h3>
+    </div>
+
+    <div class="pillar">
+      <p class="pillar-label">Our values</p>
+      <h3>Service. Excellence. Transparency. (SET)</h3>
+    </div>
+  </div>
+</section>
+
+
+<!-- what we do -->
+<section class="svc" id="services" aria-labelledby="svc-title">
+
+  <div class="svc-head">
+    <p class="svc-eyebrow">What we do</p>
+    <h2 class="svc-title" id="svc-title">
+      Energy solutions built around the way you use it.
+    </h2>
+  </div>
+
+  <div class="svc-grid">
+
+    <div class="svc-card">
+      <img src="./img/solar-home.jpg" alt="Solar panels under a blue sky">
+      <div class="svc-body">
+        <span class="svc-num">01</span>
+        <div class="svc-text">
+          <h3>Solar Installation</h3>
+          <p>Single homes to housing estates</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-card">
+      <img src="./img/power-gen.jpg" alt="Yellow industrial power generator">
+      <div class="svc-body">
+        <span class="svc-num">02</span>
+        <div class="svc-text">
+          <h3>Power Generator Sales</h3>
+          <p>Reliable power solutions for every need</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="svc-all">
+    <a class="svc-all-link" href="services.html">
+      View all services <i class="fa-solid fa-arrow-right"></i>
+    </a>
+  </div>
+
+</section>
+  </main>
+
+
+<!-- footer / contact -->
+<footer class="ft" id="contact">
+
+  <div class="ft-head">
+    <h2>Contact Information</h2>
+    <p>We are here to assist you. Reach out using any of the options below:</p>
+  </div>
+
+  <div class="ft-grid">
+
+    <div class="ft-col">
+      <span class="ft-icon"><i class="fa-solid fa-location-dot"></i></span>
+      <div>
+        <h3>Office Address</h3>
+        <p>Agbede, Ikorodu, Lagos state, Nigeria</p>
+      </div>
+    </div>
+
+    <div class="ft-col ft-list">
+      <h3>Jo Power Engineering</h3>
+      <a href="tel:+2349133609470">
+        <span class="ft-icon"><i class="fa-solid fa-phone"></i></span>
+        +234 913 360 09470
+      </a>
+      <a href="https://wa.me/2349133609470">
+        <span class="ft-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        WhatsApp Only
+      </a>
+      <a href="jopowerengineering@gmail.com">
+        <span class="ft-icon"><i class="fa-solid fa-envelope"></i></span>
+        jopowerengineering@gmail.com
+      </a>
+    </div>
+
+    <div class="ft-col ft-list">
+      <h3>Sales and Support</h3>
+      <a href="tel:+2349133609470">
+        <span class="ft-icon"><i class="fa-solid fa-phone"></i></span>
+        +234 913 360 09470
+      </a>
+      <a href="https://wa.me/2349133609470">
+        <span class="ft-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        WhatsApp Only
+      </a>
+      <a href="mailto:support@yourdomain.com">
+        <span class="ft-icon"><i class="fa-solid fa-envelope"></i></span>
+        jopowerengineering@gmail.com
+      </a>
+    </div>
+
+  </div>
+
+  <div class="ft-social">
+    <p>Connect with us on social media</p>
+    <div class="ft-social-row">
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="https://www.instagram.com/jopowerengineering1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <div class="ft-bottom">
+    <p>&copy; 2026 Jo Power Engineering. All rights reserved.</p>
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

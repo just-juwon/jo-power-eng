@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- header-->
+<header class="site-header">
+    <div class="site-nav">
+        <a href="home.html"><img src="./img/logo.jpg" alt="#" class="logo"></a>
+    
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <i id="menu-close-button" class="fa-solid fa-xmark"></i>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="calculator.html">Calculator</a></li>
+                    <li><a href="quote.html">Quote</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a class="button" href="https://wa.me/2349133609470?text=Hello%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20solar%20installation."
+                    target="_blank"  rel="noopener noreferrer">Start a Project</a></li>
+                 </ul>
+                 <i id="menu-open-button"  class="fa-solid fa-bars"></i>
+            </nav>
+    </div>
+</header>
+<main>
+    <!-- calculator banner -->
+<section class="ban ban-short" aria-labelledby="ban-title">
+  <div class="ban-inner">
+    <h1 class="ban-title" id="ban-title">Electrical Load Calculator</h1>
+  </div>
+</section>
+
+<!-- calculator -->
+<section class="calc" id="calculator" aria-label="Solar power calculator">
+
+  <div class="calc-tabs" role="tablist">
+    <button class="calc-tab" type="button" role="tab" aria-selected="false" data-tab="quick">Quick Estimate</button>
+    <button class="calc-tab active" type="button" role="tab" aria-selected="true" data-tab="builder">Appliance Load Builder</button>
+  </div>
+
+  <div class="calc-grid">
+
+    <div class="calc-card">
+
+      <!-- quick estimate -->
+      <div id="pane-quick" hidden>
+        <div class="calc-head"><h2>Quick Estimate</h2></div>
+        <p class="calc-hint">Pick a starting point, then adjust the numbers.</p>
+
+        <div class="calc-chips">
+          <button class="calc-chip" type="button" data-load="800" data-hours="6">Small flat</button>
+          <button class="calc-chip" type="button" data-load="2000" data-hours="8">3-bedroom home</button>
+          <button class="calc-chip" type="button" data-load="4500" data-hours="8">Large home</button>
+          <button class="calc-chip" type="button" data-load="1500" data-hours="9">Shop or office</button>
+        </div>
+
+        <div class="calc-field">
+          <label for="q-load">Total load (watts)</label>
+          <input type="number" id="q-load" min="0" value="0">
+        </div>
+
+        <div class="calc-field">
+          <label for="q-hours">Hours of use per day</label>
+          <input type="number" id="q-hours" min="0" max="24" value="8">
+        </div>
+      </div>
+
+      <!-- appliance load builder -->
+      <div id="pane-builder">
+        <div class="calc-head">
+          <h2>Select Appliances</h2>
+          <span class="calc-total" id="calc-total">0W Total</span>
+        </div>
+        <div class="calc-list" id="calc-list"></div>
+      </div>
+
+    </div>
+
+    <!-- results -->
+    <aside class="calc-card calc-spec" aria-live="polite">
+      <h2><i class="fa-solid fa-gear" aria-hidden="true"></i> System Specification</h2>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-label">Daily energy</span>
+          <p class="stat-value"><b id="s-daily">—</b><small>kWh</small></p>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Solar panels</span>
+          <p class="stat-value green"><b id="s-panels">—</b><small id="s-panel-w">× 450W</small></p>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Battery storage</span>
+          <p class="stat-value green"><b id="s-battery">—</b><small>kWh</small></p>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Inverter size</span>
+          <p class="stat-value blue"><b id="s-inverter">—</b><small>kVA</small></p>
+        </div>
+      </div>
+
+
+      <div class="recommend">
+         <span class="stat-label">Recommended system</span>
+         <p class="rec-type" id="s-type">—</p>
+         <p class="rec-best" id="s-best"></p>
+         <ul class="rec-notes" id="s-notes"></ul>
+       </div>
+      
+
+      <span class="stat-label capex-label">Estimated cost (₦)</span>
+      <p class="capex" id="s-capex">—</p>
+
+      <a class="calc-cta" id="calc-quote" target="_blank" rel="noopener noreferrer"
+         href="https://wa.me/2349133609470">
+        Send a Quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </aside>
+
+  </div>
+</section>
+
+<!-- ai chat -->
+<section class="ai" id="assistant" aria-labelledby="ai-title">
+
+  <div class="ai-head">
+    <p class="ai-eyebrow">Ask us anything</p>
+    <h2 id="ai-title">Chat with our assistant</h2>
+    <p>Ask about solar packages, products, prices or how the calculator works.</p>
+  </div>
+
+  <div class="ai-box">
+    <div class="ai-log" id="ai-log" aria-live="polite"></div>
+
+    <div class="ai-chips" id="ai-chips">
+      <button type="button">What size system do I need?</button>
+      <button type="button">How much does solar cost?</button>
+      <button type="button">What services do you offer?</button>
+      <button type="button">Can solar run my AC?</button>
+    </div>
+
+    <form class="ai-form" id="ai-form">
+      <input type="text" id="ai-input" placeholder="Type your question..."
+             autocomplete="off" maxlength="500" aria-label="Your question">
+      <button type="submit" aria-label="Send">
+        <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+      </button>
+    </form>
+  </div>
+
+</section>
+</main>
+
+<!-- footer / contact -->
+<footer class="ft" id="contact">
+
+  <div class="ft-head">
+    <h2>Contact Information</h2>
+    <p>We are here to assist you. Reach out using any of the options below:</p>
+  </div>
+
+  <div class="ft-grid">
+
+    <div class="ft-col">
+      <span class="ft-icon"><i class="fa-solid fa-location-dot"></i></span>
+      <div>
+        <h3>Office Address</h3>
+        <p>Agbede, Ikorodu, Lagos state, Nigeria</p>
+      </div>
+    </div>
+
+    <div class="ft-col ft-list">
+      <h3>Jo Power Engineering</h3>
+      <a href="tel:+2349133609470">
+        <span class="ft-icon"><i class="fa-solid fa-phone"></i></span>
+        +234 913 360 09470
+      </a>
+      <a href="https://wa.me/2349133609470">
+        <span class="ft-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        WhatsApp Only
+      </a>
+      <a href="jopowerengineering@gmail.com">
+        <span class="ft-icon"><i class="fa-solid fa-envelope"></i></span>
+        jopowerengineering@gmail.com
+      </a>
+    </div>
+
+    <div class="ft-col ft-list">
+      <h3>Sales and Support</h3>
+      <a href="tel:+2349133609470">
+        <span class="ft-icon"><i class="fa-solid fa-phone"></i></span>
+        +234 913 360 09470
+      </a>
+      <a href="https://wa.me/2349133609470">
+        <span class="ft-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        WhatsApp Only
+      </a>
+      <a href="mailto:support@yourdomain.com">
+        <span class="ft-icon"><i class="fa-solid fa-envelope"></i></span>
+        jopowerengineering@gmail.com
+      </a>
+    </div>
+
+  </div>
+
+  <div class="ft-social">
+    <p>Connect with us on social media</p>
+    <div class="ft-social-row">
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="https://www.instagram.com/jopowerengineering1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <div class="ft-bottom">
+    <p>&copy; 2026 Jo Power Engineering. All rights reserved.</p>
+  </div>
+
+</footer>
+    
+<script src="script.js"></script>    
+</body>
+</html>
